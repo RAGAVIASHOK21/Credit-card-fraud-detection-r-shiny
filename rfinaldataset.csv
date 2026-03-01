@@ -1,0 +1,200 @@
+﻿TransactionID,TransactionDate,TransactionType,Amount,category,MerchantID,street,city,state,Location,cc_num,Year,Month,Day,Time,job,fraud
+1,15:35.5,refund,7370,misc_net,688,561 Perry Cove,Moravian Falls,NC,San Antonio,2.70E+15,2005,9,6,19:18:00,"Psychologist, counselling",0
+2,20:35.5,refund,960,grocery_pos,109,43039 Riley Greens Suite 393,Orient,WA,Dallas,6.30E+11,2005,9,9,8:56:00,Special educational needs teacher,0
+3,08:35.5,purchase,5490,entertainment,394,594 White Dale Suite 530,Malad City,ID,New York,3.89E+13,2005,9,9,16:23:00,Nature conservation officer,0
+4,50:35.5,purchase,5291,gas_transport,944,9443 Cynthia Court Apt. 038,Boulder,MT,Philadelphia,3.53E+15,2005,9,9,16:35:00,Patent attorney,0
+5,51:35.5,purchase,5834,misc_pos,475,408 Bradley Rest,Doe Hill,VA,Phoenix,3.76E+14,2005,9,9,19:55:00,Dance movement psychotherapist,0
+6,52:35.5,purchase,6365,gas_transport,302,4655 David Island,Dublin,PA,New York,4.77E+15,2005,9,10,15:18:00,Transport planner,0
+7,31:35.5,refund,566,grocery_net,902,889 Sarah Station Suite 624,Holcomb,KS,Philadelphia,3.01E+13,2005,9,11,8:27:00,Arboriculturist,1
+8,25:35.5,purchase,4526,gas_transport,266,231 Flores Pass Suite 720,Edinburg,VA,New York,6.01E+15,2007,3,24,13:56:00,"Designer, multimedia",0
+9,20:35.5,refund,5678,misc_pos,32,6888 Hicks Stream Suite 954,Manor,PA,Chicago,4.92E+15,2007,3,24,16:46:00,Public affairs consultant,0
+10,51:35.5,purchase,8422,grocery_pos,193,21326 Taylor Squares Suite 708,Clarksville,TN,Dallas,2.72E+15,2007,3,25,19:24:00,Pathologist,0
+11,08:35.5,refund,1785,grocery_pos,349,1831 Faith View Suite 653,Clarinda,IA,San Antonio,4.64E+12,2007,3,25,22:31:00,IT trainer,0
+12,03:35.5,purchase,869,shopping_net,359,43576 Kristina Islands,Shenandoah Junction,WV,San Jose,3.77E+14,2007,3,26,13:49:00,Systems developer,1
+13,38:35.5,refund,7049,grocery_pos,219,3337 Lisa Divide,Saint Petersburg,FL,New York,1.80E+14,2007,3,26,16:41:00,"Engineer, land",0
+14,30:35.5,refund,2533,grocery_pos,617,5916 Susan Bridge Apt. 939,Grenada,CA,San Jose,5.56E+15,2007,3,26,17:49:00,Systems analyst,0
+15,02:35.5,refund,5411,shopping_pos,529,1632 Cohen Drive Suite 639,High Rolls Mountain Park,NM,Philadelphia,3.51E+15,2007,10,29,17:55:00,Naval architect,1
+16,20:35.5,purchase,5151,shopping_net,462,870 Rocha Drive,Harrington Park,NJ,San Diego,6.01E+15,2007,10,30,19:26:00,"Radiographer, diagnostic",0
+17,23:35.5,refund,6520,misc_net,912,44259 Beth Station Suite 215,Lahoma,OK,New York,6.01E+15,2007,10,31,20:29:00,"Programme researcher, broadcasting/film/video",0
+18,33:35.5,refund,1284,shopping_pos,522,4923 Campbell Pines Suite 717,Carlisle,IN,New York,3.57E+15,2007,11,2,10:42:00,Energy engineer,0
+19,41:35.5,purchase,4655,food_dining,456,268 Hayes Rue Suite 811,Harborcreek,PA,Dallas,2.35E+15,2007,11,2,17:29:00,Event organiser,1
+20,48:35.5,refund,3485,grocery_pos,134,269 Sanchez Rapids,Elizabeth,NJ,Houston,4.96E+18,2007,11,3,19:20:00,Operational researcher,0
+21,10:35.5,refund,6496,grocery_pos,51,4005 Dana Glens,Methuen,MA,San Jose,4.47E+18,2007,11,4,4:18:00,Market researcher,0
+22,16:35.5,purchase,8766,gas_transport,196,21447 Powell Circle,Moulton,IA,Philadelphia,2.31E+15,2008,5,19,7:43:00,Probation officer,0
+23,57:35.5,refund,9374,grocery_net,813,2481 Mills Lock,Plainfield,NJ,Chicago,1.80E+14,2008,5,19,14:36:00,Leisure centre manager,1
+24,11:35.5,refund,2658,shopping_pos,878,759 Erin Mount Suite 956,May,TX,Philadelphia,6.30E+11,2008,5,20,13:02:00,Corporate investment banker,0
+25,41:35.5,purchase,7949,shopping_pos,521,7683 Natasha Way Apt. 945,Waukesha,WI,Dallas,4.43E+18,2008,5,20,14:52:00,"Therapist, occupational",0
+26,28:35.5,purchase,2147,misc_net,348,551 Zachary Freeway,Bailey,NC,San Antonio,3.43E+14,2008,5,20,15:01:00,Call centre manager,1
+27,17:35.5,purchase,2847,grocery_pos,725,61390 Hayes Port,Romulus,MI,New York,3.75E+14,2008,5,22,7:53:00,Police officer,0
+28,07:35.5,purchase,9267,misc_pos,44,7483 Navarro Flats,Freedom,WY,Houston,4.33E+15,2008,5,23,16:40:00,"Education officer, museum",1
+29,24:35.5,refund,289,grocery_pos,605,2711 Duran Pines,Honokaa,HI,Chicago,4.23E+18,2009,6,2,16:34:00,Physiotherapist,0
+30,15:35.5,purchase,2834,shopping_pos,347,969 Huerta Path Apt. 270,Valentine,NE,San Diego,4.26E+15,2009,6,3,9:45:00,Network engineer,0
+31,19:35.5,refund,3105,shopping_net,595,57887 Gutierrez Harbor,Westfir,OR,Chicago,1.80E+14,2009,6,3,21:52:00,Forensic psychologist,1
+32,22:35.5,purchase,4758,grocery_pos,163,39787 Pamela Fall Suite 639,Tiptonville,TN,San Jose,4.60E+18,2009,6,5,17:51:00,Geochemist,1
+33,26:35.5,refund,1999,shopping_pos,781,445 Jerry Lights Apt. 081,Republic,MI,San Antonio,6.30E+11,2009,6,6,13:49:00,Armed forces training and education officer,0
+34,00:35.5,purchase,7834,misc_pos,510,50872 Alex Plain Suite 088,Baton Rouge,LA,Phoenix,2.71E+15,2009,6,6,14:20:00,"Designer, furniture",0
+35,14:35.5,refund,1367,shopping_pos,469,20937 Reed Lakes Apt. 271,Washington,DC,San Diego,3.74E+14,2009,6,6,17:04:00,"Optician, dispensing",0
+36,38:35.5,refund,1628,grocery_pos,322,61107 Edwards Dam Apt. 463,Big Creek,KY,Phoenix,3.50E+14,2009,6,6,17:57:00,"Psychologist, forensic",1
+37,33:35.5,refund,3656,grocery_pos,991,9333 Valentine Point,Bellmore,NY,Philadelphia,3.60E+15,2009,6,6,20:37:00,"Librarian, public",0
+38,09:35.5,refund,3990,misc_pos,369,742 Oneill Shore,Florence,MS,San Jose,2.13E+14,2009,6,7,13:11:00,Fine artist,1
+39,02:35.5,purchase,8938,gas_transport,663,41851 Victor Drives Suite 219,Allentown,PA,Houston,3.06E+13,2009,6,21,8:42:00,"Scientist, research (maths)",0
+40,12:35.5,refund,5493,grocery_pos,284,77321 Ford Via,Moriches,NY,Philadelphia,4.79E+15,2009,6,21,16:46:00,"Research officer, trade union",0
+41,10:35.5,refund,8892,gas_transport,788,3645 Atkins Island Apt. 238,Esbon,KS,San Diego,6.76E+11,2009,6,23,16:56:00,Tourism officer,0
+42,51:35.5,purchase,8533,misc_pos,207,213 Gill Expressway,Chatham,NY,Los Angeles,3.00E+13,2009,6,25,1:51:00,Human resources officer,1
+43,20:35.5,refund,7613,gas_transport,661,320 Nicholson Orchard,Thompson,UT,Dallas,4.64E+15,2009,6,25,22:54:00,"Surveyor, minerals",1
+44,08:35.5,refund,2712,grocery_pos,31,889 Sarah Station Suite 624,Holcomb,KS,Houston,3.01E+13,2009,6,27,20:23:00,Arboriculturist,0
+45,43:35.5,refund,7141,grocery_pos,4,35440 Ryan Islands,North Prairie,WI,Los Angeles,1.80E+14,2009,7,1,17:53:00,Applications developer,0
+46,23:35.5,refund,9655,grocery_pos,980,242 Brian Mountain,Laredo,TX,Houston,2.13E+14,2009,7,23,16:48:00,Video editor,0
+47,45:35.5,refund,6335,gas_transport,251,8957 Russell Key,Grant,AL,Chicago,2.27E+15,2009,7,24,3:54:00,Curator,1
+48,03:35.5,purchase,5586,grocery_pos,334,7202 Jeffrey Mills,Conway,WA,San Diego,3.55E+15,2009,7,24,14:31:00,"Research officer, political party",0
+49,05:35.5,refund,7199,shopping_net,978,702 Tabitha Drive,New Goshen,IN,Phoenix,3.51E+15,2009,7,24,15:36:00,"Engineer, mining",0
+50,03:35.5,purchase,9770,grocery_pos,639,3789 Mark Walks,Sunflower,MS,Philadelphia,4.11E+18,2009,7,25,22:03:00,"Education officer, community",1
+51,58:35.5,refund,875,grocery_pos,620,68248 Deanna Land,Enola,AR,Chicago,4.27E+15,2009,7,26,15:45:00,"Physicist, medical",0
+52,02:35.5,refund,8326,grocery_net,57,6447 Johnson Estates Apt. 986,Roosevelt,OK,Chicago,3.58E+15,2009,7,26,20:10:00,Amenity horticulturist,0
+53,29:35.5,refund,3252,gas_transport,456,7369 Gabriel Tunnel,Pointe Aux Pins,MI,San Jose,2.13E+14,2009,9,4,16:44:00,Electrical engineer,1
+54,00:35.5,purchase,1685,food_dining,970,4440 George Mills Suite 591,Dallas,TX,San Antonio,60495593109,2009,9,5,19:24:00,Television camera operator,0
+55,01:35.5,purchase,4043,grocery_pos,430,358 Pruitt Square,Jay,FL,New York,4.73E+18,2009,9,6,7:46:00,Higher education careers adviser,1
+56,04:35.5,purchase,7655,misc_pos,437,537 Walker Freeway,North Tonawanda,NY,Houston,3.04E+13,2009,9,7,7:57:00,Ambulance person,1
+57,19:35.5,refund,3173,gas_transport,685,31493 Garcia Summit,Athena,OR,San Diego,2.13E+14,2009,9,7,13:26:00,Dealer,0
+58,48:35.5,purchase,1121,grocery_pos,274,0881 Lori Pines,Chester,MD,Philadelphia,2.36E+15,2009,9,7,16:38:00,Paediatric nurse,0
+59,45:35.5,refund,3943,grocery_net,12,7566 Thompson Creek Apt. 827,Elkhart,IA,Chicago,3.57E+15,2009,9,8,14:27:00,Trading standards officer,0
+60,38:35.5,refund,8089,misc_net,277,320 Nicholson Orchard,Thompson,UT,Dallas,4.64E+15,2010,5,22,7:59:00,"Surveyor, minerals",1
+61,17:35.5,refund,9792,shopping_pos,94,165 Jerry Meadows Suite 460,Surrency,GA,San Antonio,4.51E+15,2010,5,23,13:12:00,"Engineer, technical sales",1
+62,38:35.5,purchase,6973,gas_transport,400,212 Mary Stream,Arcadia,MI,New York,3.55E+15,2010,5,23,20:14:00,"Designer, jewellery",1
+63,35:35.5,refund,5775,grocery_net,526,493 Todd Views,Gaithersburg,MD,Phoenix,4.43E+15,2010,5,24,2:43:00,Clinical biochemist,1
+64,58:35.5,refund,261,gas_transport,576,854 Walker Dale Suite 488,Bowdoin,ME,San Jose,2.72E+15,2010,5,24,16:39:00,"Engineer, electronics",0
+65,20:35.5,refund,4397,grocery_pos,879,11014 Chad Lake Apt. 573,Heart Butte,MT,Dallas,4.72E+15,2010,5,24,17:53:00,Water engineer,0
+66,51:35.5,purchase,1095,misc_net,680,44864 Melton Vista Suite 310,San Jose,CA,Houston,3.54E+15,2010,5,25,16:54:00,Science writer,1
+67,01:35.5,purchase,7729,shopping_net,546,04611 Sandra Spring Suite 059,Rumely,MI,Philadelphia,3.53E+15,2011,7,17,19:19:00,Film/video editor,0
+68,09:35.5,refund,9567,misc_net,219,9016 Jordan Bypass Apt. 516,Cranks,KY,San Diego,4.71E+15,2011,7,19,13:11:00,"Psychologist, counselling",0
+69,40:35.5,refund,1116,shopping_net,555,5812 Ramos Oval Suite 598,Ravenna,NE,Dallas,4.67E+18,2011,7,20,17:31:00,"Solicitor, Scotland",1
+70,54:35.5,purchase,7969,shopping_pos,412,29156 Mark Park Apt. 108,Utica,KS,Los Angeles,2.25E+15,2011,7,21,17:36:00,Product/process development scientist,0
+71,03:35.5,refund,6539,grocery_net,210,864 Reynolds Plains,Uledi,PA,New York,4.51E+18,2011,7,22,9:37:00,Tree surgeon,0
+72,26:35.5,purchase,7992,grocery_pos,363,0611 Stafford Valley Suite 504,Naples,FL,New York,3.50E+15,2011,7,24,7:50:00,"Programme researcher, broadcasting/film/video",1
+73,43:35.5,refund,6963,gas_transport,112,06959 Stephen Branch Suite 246,Thida,AR,San Diego,3.03E+13,2011,7,25,17:53:00,Careers information officer,0
+74,54:35.5,refund,8016,shopping_pos,109,05597 Michael Spurs,Parks,AZ,New York,3.56E+15,2015,10,15,22:44:00,"Geologist, engineering",1
+75,17:35.5,refund,8629,grocery_pos,469,144 Martinez Curve,Central,IN,Philadelphia,3.05E+13,2015,10,18,3:54:00,Counsellor,0
+76,23:35.5,purchase,978,shopping_net,823,45654 Hess Rest,Fort Washakie,WY,San Jose,5.71E+11,2015,10,18,17:06:00,Freight forwarder,0
+77,42:35.5,purchase,9368,shopping_net,447,433 John Heights Apt. 849,Etlan,VA,San Diego,3.78E+14,2015,10,19,17:38:00,Senior tax professional/tax inspector,1
+78,40:35.5,refund,4987,shopping_pos,619,62130 Miller Square Suite 785,Brinson,GA,Philadelphia,3.41E+14,2015,10,20,20:09:00,"Engineer, broadcasting (operations)",0
+79,04:35.5,refund,4959,gas_transport,94,37910 Ward Lights,Shrewsbury,MA,Los Angeles,4.48E+12,2015,10,20,22:44:00,English as a second language teacher,1
+80,52:35.5,purchase,6431,grocery_pos,620,273 Phillip Throughway,Bigelow,MN,Los Angeles,4.69E+12,2015,10,24,7:52:00,Economist,0
+81,25:35.5,refund,8671,gas_transport,979,658 Diane Glen Apt. 677,North Washington,PA,Philadelphia,5.46E+15,2016,7,30,20:12:00,Patent attorney,1
+82,23:35.5,refund,8784,gas_transport,770,7854 Stephanie Island Suite 788,Holloway,OH,Phoenix,4.98E+12,2016,7,31,3:05:00,Child psychotherapist,0
+83,50:35.5,purchase,7308,misc_pos,807,3379 Williams Common,Littleton,CO,New York,6.01E+15,2016,7,31,17:31:00,Water engineer,0
+84,34:35.5,purchase,5376,gas_transport,52,29606 Martinez Views Suite 653,Hinesburg,VT,Philadelphia,6.53E+15,2016,8,1,16:57:00,Claims inspector/assessor,1
+85,17:35.5,purchase,2162,grocery_pos,196,624 Hale Springs Apt. 572,Meadville,MO,Dallas,3.76E+14,2016,8,2,22:41:00,Tourist information centre manager,0
+86,11:35.5,purchase,164,grocery_net,282,0069 Robin Brooks Apt. 695,Elberta,MI,Houston,5.71E+11,2016,8,3,11:29:00,"Exhibitions officer, museum/gallery",1
+87,48:35.5,refund,8106,grocery_pos,926,8738 Richard Brooks,Moab,UT,Chicago,3.52E+15,2016,8,3,16:55:00,Location manager,0
+88,57:35.5,refund,2668,gas_transport,397,658 Diane Glen Apt. 677,North Washington,PA,San Antonio,5.46E+15,2010,11,15,16:47:00,Patent attorney,1
+89,48:35.5,refund,5563,grocery_net,431,0182 Owens Burgs Suite 480,Diamond,OH,Houston,3.58E+15,2010,11,16,16:59:00,"Engineer, biomedical",0
+90,43:35.5,refund,2127,gas_transport,701,4664 Sanchez Common Suite 930,Bradley,SC,Philadelphia,2.13E+14,2010,11,21,22:49:00,Research scientist (physical sciences),1
+91,22:35.5,refund,2795,gas_transport,846,1007 Colton Forks,Hopewell,VA,New York,3.59E+15,2010,11,25,16:38:00,Purchasing manager,0
+92,11:35.5,purchase,9787,gas_transport,941,17547 Stephen Turnpike Apt. 846,Hawthorne,CA,New York,4.68E+15,2010,11,27,16:38:00,"Editor, magazine features",0
+93,56:35.5,purchase,5358,grocery_pos,817,31472 Cody Place Suite 740,Kensington,MD,Dallas,3.50E+15,2010,11,30,13:41:00,Operations geologist,1
+94,06:35.5,refund,5718,misc_net,87,2481 Mills Lock,Plainfield,NJ,San Antonio,1.80E+14,2010,12,1,17:25:00,Leisure centre manager,0
+95,56:35.5,refund,6836,grocery_net,708,74835 Garner Point,Ruth,NV,New York,6.51E+15,2012,5,10,13:27:00,Interpreter,0
+96,48:35.5,purchase,491,misc_net,336,519 Jerry Views,Avoca,IA,Philadelphia,4.20E+12,2012,5,11,14:59:00,Engineering geologist,1
+97,21:35.5,refund,5992,gas_transport,188,5045 Emily Wall,Princeton,IA,San Jose,4.42E+15,2012,5,13,16:43:00,Agricultural consultant,0
+98,51:35.5,purchase,3661,grocery_net,407,67210 Lori Creek,Sherman,TX,San Jose,3.52E+15,2012,5,13,19:03:00,Systems developer,1
+99,02:35.5,purchase,6284,grocery_pos,656,244 Abbott Parkway,Loxahatchee,FL,Chicago,6.59E+15,2012,5,18,20:20:00,Paramedic,1
+100,12:35.5,purchase,3199,grocery_net,818,2970 Flores Brooks,Smackover,AR,Philadelphia,6.01E+15,2012,5,19,16:42:00,Financial adviser,0
+101,29:35.5,refund,6378,gas_transport,68,244 Abbott Parkway,Loxahatchee,FL,Chicago,6.59E+15,2012,5,20,17:11:00,Paramedic,0
+102,05:35.5,purchase,8492,grocery_pos,837,494 Burke Ports,Cokeburg,PA,Chicago,4.15E+15,2013,4,26,13:22:00,Dealer,0
+103,00:35.5,refund,3204,misc_pos,37,2497 John Motorway Suite 922,Leetsdale,PA,Houston,6.39E+11,2013,4,26,17:57:00,"Administrator, education",1
+104,12:35.5,refund,7315,gas_transport,78,2027 Snyder Track,Manville,WY,Dallas,2.24E+15,2013,4,27,10:30:00,Educational psychologist,0
+105,59:35.5,refund,2554,misc_pos,348,641 Steven Mall Apt. 299,Westhampton Beach,NY,New York,5.10E+15,2013,4,29,7:42:00,Financial trader,0
+106,11:35.5,purchase,9096,shopping_pos,574,022 Moore Island,New York City,NY,Los Angeles,1.80E+14,2013,4,29,13:02:00,Audiological scientist,0
+107,50:35.5,refund,2831,gas_transport,725,248 James Squares Apt. 838,Halstad,MN,New York,4.13E+15,2013,5,2,3:47:00,"Scientist, audiological",1
+108,43:35.5,purchase,8254,misc_net,376,5884 Sandoval Square Apt. 371,Allenhurst,NJ,San Diego,4.02E+18,2013,5,2,10:37:00,"Administrator, charities/voluntary organisations",0
+109,36:35.5,refund,9862,shopping_net,934,168 Michael Coves Suite 343,June Lake,CA,Los Angeles,4.47E+15,2013,10,10,7:52:00,Health service manager,0
+110,48:35.5,refund,5156,shopping_net,78,7177 Steven Forges,Sixes,OR,Phoenix,3.04E+13,2013,10,11,17:48:00,Retail merchandiser,1
+111,07:35.5,refund,8210,misc_net,727,53696 Laura Radial,Holstein,NE,San Jose,3.49E+14,2013,10,14,12:03:00,Telecommunications researcher,0
+112,28:35.5,purchase,3940,entertainment,258,0043 Henry Plaza,Brantley,AL,San Diego,1.80E+14,2013,10,14,12:48:00,Exercise physiologist,0
+113,56:35.5,purchase,1128,shopping_net,441,755 Gardner Heights Apt. 420,Paxton,MA,Chicago,2.26E+15,2013,10,14,13:30:00,Accounting technician,1
+114,35:35.5,refund,7485,grocery_pos,305,1893 Katie Tunnel,Westerville,NE,Phoenix,4.98E+15,2013,10,17,7:53:00,Product designer,1
+115,40:35.5,refund,602,grocery_net,364,16744 Campbell Wall Apt. 372,Timberville,VA,San Diego,3.76E+14,2013,10,20,13:02:00,Waste management officer,1
+116,15:35.5,purchase,7010,grocery_pos,339,950 Sheryl Spurs,Dunlevy,PA,New York,6.01E+15,2014,7,15,7:45:00,Mining engineer,0
+117,57:35.5,purchase,9162,entertainment,382,1007 Colton Forks,Hopewell,VA,San Jose,3.59E+15,2014,7,15,16:50:00,Purchasing manager,0
+118,46:35.5,purchase,7038,gas_transport,464,033 Tara Brook Suite 523,Coyle,OK,San Diego,4.61E+15,2014,7,15,18:41:00,Amenity horticulturist,0
+119,41:35.5,purchase,4588,gas_transport,714,7838 Jason Squares,Elizabethtown,KY,San Diego,4.23E+15,2014,7,15,20:41:00,Surgeon,1
+120,53:35.5,refund,306,gas_transport,244,144 Yu Locks Apt. 754,Garrattsville,NY,San Diego,5.02E+11,2014,7,15,20:43:00,Naval architect,0
+121,56:35.5,refund,5234,grocery_net,231,1831 Faith View Suite 653,Clarinda,IA,Los Angeles,4.64E+12,2014,7,16,7:54:00,IT trainer,0
+122,20:35.5,purchase,6077,food_dining,443,5069 Scott Pass Apt. 654,Meadville,MS,Phoenix,5.02E+11,2014,7,16,13:23:00,"Therapist, horticultural",1
+123,29:35.5,refund,7821,misc_net,455,908 Brooks Brook,Lomax,IL,New York,3.03E+13,2017,5,2,16:51:00,Environmental consultant,0
+124,51:35.5,purchase,7135,misc_pos,608,8925 Nicholas Points,Egan,LA,Philadelphia,4.68E+12,2017,5,4,14:52:00,Broadcast presenter,1
+125,20:35.5,refund,1584,grocery_pos,232,566 Megan Well,Brownville,NY,Chicago,3.57E+15,2017,5,4,15:49:00,"Producer, radio",0
+126,36:35.5,refund,7958,grocery_net,955,7566 Thompson Creek Apt. 827,Elkhart,IA,San Jose,3.57E+15,2017,5,4,22:36:00,Trading standards officer,1
+127,11:35.5,purchase,963,gas_transport,897,566 Megan Well,Brownville,NY,Los Angeles,3.57E+15,2017,5,6,16:39:00,"Producer, radio",0
+128,26:35.5,refund,2890,grocery_net,663,641 Steven Mall Apt. 299,Westhampton Beach,NY,San Jose,5.10E+15,2017,5,7,17:10:00,Financial trader,0
+129,20:35.5,purchase,7508,grocery_pos,983,3861 Anderson Ramp Apt. 536,Drakes Branch,VA,Chicago,6.01E+15,2017,5,11,22:36:00,Energy engineer,1
+130,46:35.5,purchase,8855,grocery_net,349,0356 Sarah Light,Ballwin,MO,Dallas,3.51E+15,2018,5,29,17:33:00,"Engineer, communications",0
+131,02:35.5,refund,5216,misc_net,366,34180 Lopez Plaza,Fields Landing,CA,San Jose,3.52E+15,2018,5,30,17:57:00,"Scientist, audiological",0
+132,00:35.5,purchase,6119,shopping_pos,486,292 Lowe Dam Suite 858,West Palm Beach,FL,San Antonio,6.76E+11,2018,5,30,19:00:00,Historic buildings inspector/conservation officer,1
+133,19:35.5,refund,1857,misc_pos,587,766 Potter Well,West Chazy,NY,Chicago,3.64E+13,2018,6,1,16:09:00,Engineering geologist,0
+134,24:35.5,purchase,7674,gas_transport,816,137 Adam Dale,Lebanon,VA,New York,3.54E+15,2018,6,3,22:31:00,"Teacher, English as a foreign language",0
+135,34:35.5,purchase,6474,grocery_pos,648,4038 Smith Avenue,Jones,AL,San Antonio,6.01E+15,2018,6,5,1:31:00,Materials engineer,1
+136,16:35.5,refund,6992,grocery_pos,207,566 Megan Well,Brownville,NY,San Diego,3.57E+15,2018,6,5,4:12:00,"Producer, radio",1
+137,07:35.5,purchase,1778,food_dining,806,793 Hooper Tunnel Suite 154,Burke,VA,Chicago,4.96E+18,2019,1,20,17:58:00,Health visitor,0
+138,30:35.5,purchase,3342,food_dining,616,838 Dan Haven Suite 003,Webster City,IA,New York,3.57E+15,2019,1,22,13:42:00,Medical secretary,0
+139,09:35.5,refund,4736,shopping_pos,163,25955 Amy Via,Ozawkie,KS,Phoenix,4.06E+15,2019,1,23,22:52:00,Theatre director,0
+140,24:35.5,refund,1159,shopping_net,728,374 Christopher Ramp Suite 855,Blackville,SC,Phoenix,4.19E+12,2019,1,24,13:41:00,Technical brewer,0
+141,47:35.5,purchase,6768,shopping_pos,814,5916 Susan Bridge Apt. 939,Grenada,CA,Philadelphia,5.56E+15,2019,1,26,22:42:00,Systems analyst,1
+142,46:35.5,purchase,3257,gas_transport,688,2674 Bentley Radial,Damascus,VA,Dallas,6.52E+15,2019,1,28,22:30:00,Land/geomatics surveyor,0
+143,45:35.5,refund,6015,gas_transport,621,889 Sarah Station Suite 624,Holcomb,KS,Houston,3.01E+13,2019,1,29,16:24:00,Arboriculturist,0
+144,45:35.5,refund,9889,grocery_pos,141,62631 Ashley Ramp Apt. 965,Sea Island,GA,Houston,3.54E+15,2019,1,31,1:36:00,"Engineer, structural",0
+145,03:35.5,refund,2793,shopping_net,282,682 Mills Way Apt. 814,Rule,TX,Phoenix,2.13E+14,2019,1,31,2:53:00,"Physicist, medical",0
+146,48:35.5,purchase,3727,gas_transport,818,901 Ariel Points,Jefferson,NY,Houston,3.67E+13,2019,1,31,7:47:00,Diagnostic radiographer,0
+147,05:35.5,refund,9655,gas_transport,294,663 Ramirez Trace Apt. 951,Huntsville,AL,San Antonio,3.51E+15,2019,1,31,18:27:00,Television production assistant,0
+148,14:35.5,purchase,5550,gas_transport,675,1652 James Mews,Hinckley,OH,San Antonio,6.01E+15,2019,2,1,18:14:00,Medical sales representative,0
+149,31:35.5,purchase,1763,misc_pos,574,8415 Vaughn Squares Apt. 788,Acworth,NH,San Diego,3.82E+13,2019,4,16,18:46:00,Naval architect,0
+150,21:35.5,purchase,9821,gas_transport,381,77944 Daniels Valley Suite 921,Camden,NY,San Antonio,2.13E+14,2019,4,17,16:33:00,Building control surveyor,1
+151,36:35.5,purchase,5692,grocery_net,565,302 Christina Islands,Smiths Grove,KY,Los Angeles,4.65E+15,2019,4,17,19:22:00,"Therapist, sports",0
+152,39:35.5,refund,7492,gas_transport,794,20937 Reed Lakes Apt. 271,Washington,DC,Phoenix,3.74E+14,2019,4,21,4:53:00,"Optician, dispensing",0
+153,41:35.5,purchase,1406,misc_pos,174,889 Sarah Station Suite 624,Holcomb,KS,Chicago,3.01E+13,2019,4,22,16:08:00,Arboriculturist,1
+154,22:35.5,purchase,6876,grocery_net,207,899 Michele View Suite 960,Philadelphia,PA,Phoenix,3.58E+15,2019,4,26,2:35:00,Structural engineer,0
+155,19:35.5,refund,5964,grocery_net,187,4720 Anna Ways,Murrayville,IL,Houston,3.54E+15,2019,4,26,18:14:00,Commercial/residential surveyor,0
+156,07:35.5,purchase,9574,gas_transport,964,34180 Lopez Plaza,Fields Landing,CA,Philadelphia,3.52E+15,2009,6,10,11:18:00,"Scientist, audiological",0
+157,11:35.5,refund,7626,gas_transport,118,7428 Martinez Flats,Melbourne,FL,Houston,3.48E+14,2009,6,11,7:41:00,Database administrator,0
+158,01:35.5,purchase,9001,grocery_pos,279,8925 Nicholas Points,Egan,LA,Philadelphia,4.68E+12,2009,6,11,11:27:00,Broadcast presenter,1
+159,17:35.5,refund,5675,shopping_pos,681,3703 Benson Wells,Palmyra,NY,San Antonio,3.75E+14,2009,6,12,11:07:00,Exhibition designer,0
+160,10:35.5,refund,5630,misc_net,796,6574 William Hill Apt. 375,Jermyn,PA,San Jose,3.04E+13,2009,6,13,18:57:00,Training and development officer,0
+161,15:35.5,refund,4513,shopping_pos,434,079 Chelsea Rest,Belfast,NY,San Jose,2.13E+14,2009,6,14,11:22:00,Mechanical engineer,0
+162,27:35.5,purchase,3848,misc_pos,1,576 House Crossroad,West Sayville,NY,Phoenix,4.65E+18,2009,6,14,14:39:00,Film/video editor,1
+163,54:35.5,purchase,763,misc_net,824,67089 Caitlin Meadow Apt. 905,Sturgis,MS,Philadelphia,2.23E+15,2009,6,19,10:48:00,Medical physicist,0
+164,05:35.5,refund,2098,shopping_net,560,9379 Vanessa Run Apt. 400,Lohrville,IA,San Jose,4.62E+12,2009,6,19,11:07:00,Administrator,0
+165,21:35.5,refund,8094,grocery_pos,789,1499 Michael Rue,Arlington,VA,San Jose,3.75E+14,2009,6,19,19:16:00,Mudlogger,0
+166,14:35.5,refund,1595,grocery_pos,471,598 Martin Pine Suite 365,Saint Paul,MN,San Diego,5.00E+15,2009,6,19,19:17:00,Fisheries officer,1
+167,00:35.5,refund,3404,misc_net,666,380 Martin Mission,Girard,GA,San Diego,3.69E+13,2009,6,20,11:12:00,"Conservator, museum/gallery",0
+168,35:35.5,refund,3863,shopping_pos,584,3539 Mckenzie Stream,Fairview,NJ,New York,4.54E+12,2009,6,20,11:39:00,"Programmer, multimedia",0
+169,14:35.5,purchase,5332,entertainment,255,841 Cheryl Centers Suite 115,Farmington,NY,San Diego,3.51E+15,2009,6,20,14:31:00,Cytogeneticist,1
+170,21:35.5,purchase,1953,gas_transport,28,686 Linda Rest,Kilgore,TX,San Antonio,4.09E+18,2009,8,17,9:07:00,Multimedia programmer,0
+171,23:35.5,refund,6685,food_dining,551,7955 Allen Orchard Apt. 336,Springfield,GA,San Jose,4.41E+18,2009,8,17,11:18:00,"Therapist, occupational",0
+172,57:35.5,refund,1391,gas_transport,826,7233 John Parks,Lepanto,AR,Phoenix,3.58E+15,2009,8,18,4:33:00,Counselling psychologist,0
+173,49:35.5,purchase,3681,shopping_pos,737,6638 Lucero Mill Suite 952,Karnack,TX,Phoenix,3.56E+15,2009,8,18,11:23:00,Chiropodist,0
+174,59:35.5,refund,7654,grocery_pos,303,0207 Griffith Plains Apt. 544,Louisiana,MO,San Diego,2.32E+15,2009,8,18,15:17:00,"Teacher, early years/pre",1
+175,11:35.5,purchase,7380,gas_transport,3,2819 Luke Greens Suite 563,Kansas City,MO,Los Angeles,5.00E+15,2009,8,19,11:14:00,Counsellor,0
+176,56:35.5,refund,1736,shopping_net,505,7020 Doyle Stream Apt. 951,Mesa,ID,San Jose,4.08E+12,2009,8,20,11:18:00,Cartographer,0
+177,45:35.5,refund,3796,entertainment,502,13776 Hicks Plains,Pomona,NY,Houston,4.74E+15,2010,4,15,22:44:00,Pensions consultant,0
+178,02:35.5,purchase,798,shopping_pos,484,1893 Katie Tunnel,Westerville,NE,San Diego,4.98E+15,2010,4,15,23:40:00,Product designer,1
+179,34:35.5,purchase,4837,grocery_pos,582,529 Joshua Knoll Apt. 511,Lonetree,WY,Phoenix,6.01E+15,2010,4,16,11:27:00,Research scientist (physical sciences),0
+180,29:35.5,refund,954,shopping_pos,714,49120 Regina Island Apt. 170,Port Saint Lucie,FL,Phoenix,4.12E+15,2010,4,17,11:12:00,Primary school teacher,0
+181,30:35.5,purchase,8264,gas_transport,232,7618 Gonzales Mission,Centerview,MO,Los Angeles,3.58E+15,2010,4,17,19:08:00,Electronics engineer,1
+182,22:35.5,refund,5955,grocery_pos,210,20581 Pena Walks,Colorado Springs,CO,Houston,4.56E+18,2010,4,18,11:06:00,Museum/gallery exhibitions officer,0
+183,18:35.5,purchase,7492,misc_pos,27,240 Tracy Forges,Easton,KS,Los Angeles,4.39E+12,2010,4,18,11:25:00,Air broker,0
+184,02:35.5,purchase,6628,misc_pos,706,5745 Blair Locks,West Columbia,SC,San Diego,4.49E+18,2010,8,12,11:09:00,Chemical engineer,1
+185,51:35.5,purchase,5349,grocery_pos,429,6412 Elizabeth Gardens Suite 633,Maysville,KY,Dallas,3.01E+13,2010,8,12,12:18:00,Advertising account executive,0
+186,52:35.5,refund,5272,grocery_pos,828,519 Jerry Views,Avoca,IA,Dallas,4.20E+12,2010,8,13,11:19:00,Engineering geologist,0
+187,34:35.5,refund,1807,grocery_net,174,821 Solis Points,Muskegon,MI,Chicago,4.30E+15,2010,8,13,14:39:00,Historic buildings inspector/conservation officer,1
+188,21:35.5,purchase,5891,misc_net,361,17547 Stephen Turnpike Apt. 846,Hawthorne,CA,New York,4.68E+15,2010,8,14,11:16:00,"Editor, magazine features",0
+189,31:35.5,purchase,5635,grocery_net,627,857 Aaron Circles Suite 398,Johns Island,SC,Philadelphia,3.53E+15,2010,8,15,11:23:00,Materials engineer,1
+190,33:35.5,refund,5031,shopping_net,75,27823 Andrew Underpass Suite 948,Metairie,LA,San Diego,4.97E+15,2010,8,15,14:30:00,Advertising account planner,0
+191,24:35.5,purchase,3610,grocery_net,916,8011 Chapman Tunnel Apt. 568,Blairsden-Graeagle,CA,San Jose,3.03E+13,2010,9,15,14:46:00,Chartered legal executive (England and Wales),1
+192,48:35.5,purchase,302,gas_transport,862,257 Victor Stravenue,Hampton,VA,San Jose,3.54E+15,2010,9,16,11:12:00,Accounting technician,1
+193,21:35.5,refund,4318,gas_transport,417,69608 Perez Mountain Apt. 006,Viola,AR,San Antonio,4.76E+18,2010,9,16,11:19:00,Psychiatric nurse,1
+194,04:35.5,purchase,9058,gas_transport,615,9134 Darryl Flat Suite 916,Paulding,OH,New York,4.24E+15,2010,9,16,14:18:00,Secondary school teacher,0
+195,27:35.5,purchase,4489,grocery_pos,37,26975 Richardson Mills Apt. 402,Sontag,MS,Philadelphia,6.52E+15,2010,9,19,11:23:00,"Librarian, academic",0
+196,19:35.5,purchase,2427,entertainment,786,13613 Hammond Ferry,Clutier,IA,Los Angeles,3.56E+15,2010,9,19,19:27:00,"Embryologist, clinical",0
+197,45:35.5,refund,8104,gas_transport,345,03512 Jackson Ports,Reno,NV,Phoenix,4.36E+15,2010,9,20,9:35:00,Immunologist,0
+198,59:35.5,purchase,3031,gas_transport,367,7483 Navarro Flats,Freedom,WY,Houston,4.33E+15,2011,10,7,11:08:00,"Education officer, museum",1
+199,18:35.5,purchase,7877,grocery_net,722,4005 Dana Glens,Methuen,MA,New York,4.47E+18,2011,10,8,14:10:00,Market researcher,0
